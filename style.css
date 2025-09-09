@@ -1,0 +1,273 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 2px solid rgb(224, 231, 234);
+}
+.one{
+    width: 100%;
+    height: 200px;
+    background-color: rgb(231, 243, 18);
+    display: flex;
+}
+.six{
+    width: 20%;
+    height: 200px;
+    background-color: rgb(178, 13, 233);
+}
+.seven{
+    width: 20%;
+    height: 200px;
+    background-color: rgba(180, 189, 12, 0.088);
+}
+.eight{
+    width: 20%;
+    height: 200px;
+    background-color: rgb(220, 10, 94);
+
+}
+.eleven{
+    width: 100%;
+    height: 100px ;
+    background-color: bisque;
+    display: flex;
+
+}
+.thirteen{
+    width: 25%;
+    height: 100px;
+    background-color: cadetblue;
+}
+.fourteen{
+    width: 25%;
+    height: 100px;
+    background-color: blanchedalmond;
+}
+.fifteen{
+    width: 25%;
+    height: 100px;
+    background-color: rgb(87, 54, 4);
+}
+.sixteen{
+    width: 25%;
+    height: 100px;
+    background-color: rgb(92, 88, 81);
+}
+
+
+.twelve{
+    width:100% ;
+    height: 100px;
+    background-color: beige;
+}
+.nine{
+    width: 20%;
+    height: 200px;
+    background-color: rgb(8, 224, 52);
+}
+.ten{
+    width: 20%;
+    height: 200px;
+    background-color: rgb(230, 141, 6);
+}
+.two{
+    width: 100%;
+    height: 200px;
+    background-color: rgb(4, 9, 0);
+    display: flex;
+}
+.n17{
+    width: 50%;
+    height:200px ;
+    background-color: darkolivegreen;
+}
+.n18{
+    width: 50%;
+    height: 200px; ;
+    background-color: powderblue;
+}
+.n19{
+    width:100% ;
+    height:100px ;
+    background-color: brown;
+    display: flex;
+}
+.n20{
+    width:100% ;
+    height:100px ;
+    background-color: rgb(72, 5, 99);
+}
+.n21{
+    width: 50%;
+    height:100px ;
+    background-color: burlywood;
+}
+.n23{
+    width: 100%;
+    height: 50px;
+    background-color: brown;
+}
+.n24{
+    width: 100%;
+    height: 50px;
+    background-color: rgba(51, 50, 50, 0.048);
+    display: flex;
+}
+.n25{
+    width: 50%;
+    height: 50px;
+    background-color: rgb(230, 217, 217);
+}
+.n26{
+    width: 50%;
+    height: 50px;
+    background-color: rgb(92, 89, 94);
+}
+.n22{
+    width: 50%;
+    height:100px ;
+    background-color: chocolate;
+}
+
+
+.three{
+    width: 100%;
+    height: 200px;
+    background-color: rgb(88, 13, 228);
+    display: flex;
+    
+}
+.n27{
+    width: 70%;
+    height: 200px;
+    background-color: crimson;
+    
+}
+.n30{
+    width: 100%;
+    height: 100px;
+    background-color: cyan;
+}
+.n31{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(13, 66, 66);
+    display: flex;
+}
+.n32{
+    width:80% ;
+    height:100px ;
+    background-color: rgb(183, 184, 184);
+}
+.n33{
+    width:100% ;
+    height:100px ;
+    background-color: rgb(14, 32, 32);
+}
+.n34{
+    width:100% ;
+    height:100px ;
+    background-color: rgb(226, 198, 239);
+}
+
+
+
+.n28{
+    width: 100%;
+    height: 200px;
+    background-color: rgb(48, 39, 41);
+}
+.n29{
+    width: 100%;
+    height: 200px;
+    background-color: rgb(241, 229, 232);
+}
+.n35{
+    width: 100%;
+    height: 100px;
+    background-color: darkcyan;
+    display: flex;
+}
+.n37{
+    width: 25%;
+    height: 100px;
+    background-color: burlywood;
+}
+.n38{
+    width: 25%;
+    height: 100px;
+    background-color: rgb(103, 95, 88);
+}
+.n38{
+    width: 25%;
+    height: 100px;
+    background-color: rgb(103, 95, 88);
+}
+.n41{
+    width: 100%;
+    height: 50px;
+    background-color: antiquewhite;
+}
+.n42{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(111, 109, 106);
+    display: flex;
+}
+.n43{
+    width: 50%;
+    height:50px ;
+    background-color: darkgreen;
+}
+.n44{
+    width: 50%;
+    height:50px ;
+    background-color: rgb(161, 242, 161);
+}
+.n39{
+    width: 25%;
+    height: 100px;
+    background-color: rgb(80, 34, 54);
+}
+.n40{
+    width: 25%;
+    height: 100px;
+    background-color: rgb(169, 163, 174);
+}
+.n36{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(179, 182, 182);
+}
+.four{
+    width: 100%;
+    height: 200px;
+    background-color: rgb(39, 36, 37);
+    display: flex;
+}
+.n45{
+    width:25% ;
+    height: 200px;
+    background-color: cornflowerblue;
+}
+.n46{
+    width:25% ;
+    height: 200px;
+    background-color: rgb(18, 87, 216);
+}
+.n47{
+    width:25% ;
+    height: 200px;
+    background-color: rgb(17, 47, 103);
+}
+.n48{
+    width:25% ;
+    height: 200px;
+    background-color: rgb(117, 143, 193);
+}
+
+.five{
+    width: 100%;
+    height: 200px;
+    background-color: rgb(150, 26, 57);
+}
